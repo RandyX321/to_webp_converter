@@ -1,0 +1,21 @@
+{
+  "name": "universal-image-converter",
+  "version": "1.0.0",
+  "description": "通用图片批量转换工具 - 支持PNG/JPG/JPEG/BMP/TIFF/GIF转WebP",
+  "main": "convert.js",
+  "scripts": {
+    "convert": "node convert.js",
+    "convert-overwrite": "node convert.js --overwrite",
+    "convert-preserve": "node convert.js --preserve-size",
+    "convert-subfolders": "node convert.js --subfolders",
+    "install-deps": "npm install sharp",
+    "check-input": "node -e \"const fs=require('fs'),path=require('path'); const dir='D:\\\\Tarot_Cards\\\\Cards-png'; if(fs.existsSync(dir)){console.log('图片文件列表:'); fs.readdirSync(dir).filter(f=>['.png','.jpg','.jpeg','.bmp','.tiff','.gif'].includes(path.extname(f).toLowerCase())).forEach(f=>console.log(' -',f))} else {console.log('输入目录不存在')};\"",
+    "check-output": "node -e \"const fs=require('fs'); const dir='D:\\\\Tarot_Cards\\\\Cards-webp'; if(fs.existsSync(dir)){console.log('WebP文件列表:'); fs.readdirSync(dir).forEach(f=>console.log(' -',f))} else {console.log('输出目录不存在')}\""
+  },
+  "dependencies": {
+    "sharp": "^0.33.0"
+  },
+  "keywords": ["image", "webp", "conversion", "batch", "tarot", "png", "jpg", "compression"],
+  "author": "Your Name",
+  "license": "MIT"
+}

@@ -1,0 +1,56 @@
+{
+  "timestamp": "2025-09-20T15:55:00.676Z",
+  "config": {
+    "inputDir": "D:\\image_converter\\image_input",
+    "outputDir": "D:\\image_converter\\image_output",
+    "quality": 85,
+    "maxWidth": 800,
+    "maxHeight": 1200,
+    "preserveOriginalSize": false,
+    "supportedFormats": [
+      ".png",
+      ".jpg",
+      ".jpeg",
+      ".bmp",
+      ".tiff",
+      ".gif"
+    ],
+    "overwriteExisting": false,
+    "createSubfolders": false
+  },
+  "summary": {
+    "totalFiles": 3,
+    "successful": 3,
+    "skipped": 0,
+    "failed": 0
+  },
+  "results": [
+    {
+      "inputFile": "job_hunt.png",
+      "success": true,
+      "skipped": false,
+      "error": null,
+      "originalSize": 2248762,
+      "compressedSize": 23210,
+      "compressionRatio": "99.0%"
+    },
+    {
+      "inputFile": "job_search.png",
+      "success": true,
+      "skipped": false,
+      "error": null,
+      "originalSize": 2414802,
+      "compressedSize": 53378,
+      "compressionRatio": "97.8%"
+    },
+    {
+      "inputFile": "job_tracker.png",
+      "success": true,
+      "skipped": false,
+      "error": null,
+      "originalSize": 70060,
+      "compressedSize": 17548,
+      "compressionRatio": "75.0%"
+    }
+  ]
+}
